@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>E-commerce Dashboard</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Overview</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Orders</a></li>
+                    <li><a href="#">Customers</a></li>
+                    <li><a href="#">Reports</a></li>
+                </ul>
+            </nav>
+        </header>
+        <aside class="sidebar">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#">Add New Product</a></li>
+                <li><a href="#">View All Orders</a></li>
+                <li><a href="#">Manage Customers</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </aside>
+        <main class="main-content">
+            <section class="overview-cards">
+                <div class="card">
+                    <h3>Total Sales</h3>
+                    <p>$15,230.50</p>
+                </div>
+                <div class="card">
+                    <h3>Total Orders</h3>
+                    <p>1,234</p>
+                </div>
+                <div class="card">
+                    <h3>New Customers</h3>
+                    <p>78</p>
+                </div>
+                <div class="card">
+                    <h3>Products Sold</h3>
+                    <p>5,678</p>
+                </div>
+            </section>
+
+            <section class="charts-section">
+                <div class="chart-card">
+                    <h3>Sales Over Time</h3>
+                    <div id="sales-chart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3>Top Selling Products</h3>
+                    <div id="top-products-chart"></div>
+                </div>
+            </section>
+
+            <section class="recent-orders">
+                <h2>Recent Orders</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1001</td>
+                            <td>John Doe</td>
+                            <td>$150.00</td>
+                            <td>Pending</td>
+                            <td>2023-10-26</td>
+                        </tr>
+                        <tr>
+                            <td>#1002</td>
+                            <td>Jane Smith</td>
+                            <td>$230.50</td>
+                            <td>Completed</td>
+                            <td>2023-10-25</td>
+                        </tr>
+                        <tr>
+                            <td>#1003</td>
+                            <td>Peter Jones</td>
+                            <td>$75.20</td>
+                            <td>Shipped</td>
+                            <td>2023-10-25</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
